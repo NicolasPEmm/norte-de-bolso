@@ -97,6 +97,6 @@ Depois de editar o catálogo, rode os testes. O teste de estrutura verifica a qu
 
 Trabalho individual de Nicolas Preisig Emmendoerfer. O escopo de responsabilidade está em [EQUIPE.md](EQUIPE.md).
 
-Foi usado o Codex para ajudar a programar o jogo em Kotlin/Compose, criar os mapas e os desenhos, escrever os testes e organizar este README. A verificação incluiu os testes de regras e a execução no emulador em modo avião: foram conferidas as 12 cartas, as portas, os giros, a virada de face e o progresso depois de reabrir o app.
+Foi usado o Codex para ajudar a programar o jogo em Kotlin/Compose, criar os mapas e os desenhos e organizar este README. A verificação incluiu os testes de regras e a execução no emulador em modo avião: foram conferidas as 12 cartas, as portas, os giros, a virada de face e o progresso depois de reabrir o app.
 
 O código é distribuído sob a [licença MIT](LICENSE). As cartas e a arte originais usam [CC BY 4.0](docs/LICENCA-ARTE-E-CARTAS.md). O APK assinado está na página de [Releases](https://github.com/NicolasPEmm/norte-de-bolso/releases).
