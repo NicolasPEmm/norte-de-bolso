@@ -1,0 +1,416 @@
+[
+  {
+    "id": "primeiro-traco",
+    "nivel": "Primeiros passos",
+    "nome": "Primeiro traço",
+    "inicio": "A:A4",
+    "saida": "A:E2",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A4 B4 B3 C3 D3 D2 E2",
+          "B3 A3 A2",
+          "D3 D4"
+        ]
+      }
+    }
+  },
+  {
+    "id": "duas-portas",
+    "nivel": "Primeiros passos",
+    "nome": "Duas portas",
+    "inicio": "A:A3",
+    "saida": "A:E3",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A3 B3 C3 D3 E3",
+          "B3 B2 C2 D2 D3"
+        ],
+        "portas": [
+          {
+            "de": "B3",
+            "ate": "C3",
+            "seta": "L"
+          },
+          {
+            "de": "C2",
+            "ate": "D2",
+            "seta": "N"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "quarto-de-volta",
+    "nivel": "Primeiros passos",
+    "nome": "Quarto de volta",
+    "inicio": "A:B4",
+    "saida": "A:D2",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "B4 B3 C3 D3 D2"
+        ],
+        "giros": {
+          "C3": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "fecho-de-vento",
+    "nivel": "Primeiros passos",
+    "nome": "Fecho de vento",
+    "inicio": "A:A3",
+    "saida": "A:E3",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A3 B3 C3 D3 E3",
+          "C3 C2",
+          "B3 B4"
+        ],
+        "portas": [
+          {
+            "de": "C3",
+            "ate": "D3",
+            "seta": "O"
+          }
+        ],
+        "giros": {
+          "C2": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "outro-lado",
+    "nivel": "Travessias",
+    "nome": "Outro lado",
+    "inicio": "A:B4",
+    "saida": "B:D2",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "B4 B3 C3"
+        ],
+        "virar": [
+          "C3"
+        ]
+      },
+      "B": {
+        "trilhas": [
+          "C3 C2 D2"
+        ],
+        "virar": [
+          "C3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dois-portos",
+    "nivel": "Travessias",
+    "nome": "Dois portos",
+    "inicio": "A:A4",
+    "saida": "A:E2",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A4 B4 B3 B2",
+          "B3 A3",
+          "D3 D2 E2",
+          "D3 E3"
+        ],
+        "virar": [
+          "B2",
+          "D3"
+        ]
+      },
+      "B": {
+        "trilhas": [
+          "B2 C2 C3 D3",
+          "C3 C4 B4",
+          "C2 D2"
+        ],
+        "virar": [
+          "B2",
+          "D3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "esquina-cega",
+    "nivel": "Travessias",
+    "nome": "Esquina cega",
+    "inicio": "A:A4",
+    "saida": "B:E2",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A4 B4 B3 C3 D3",
+          "C3 C2 B2",
+          "D3 D4"
+        ],
+        "portas": [
+          {
+            "de": "C3",
+            "ate": "D3",
+            "seta": "O"
+          }
+        ],
+        "giros": {
+          "B2": 1
+        },
+        "virar": [
+          "D3"
+        ]
+      },
+      "B": {
+        "trilhas": [
+          "D3 C3 C2 D2 E2",
+          "C3 B3"
+        ],
+        "virar": [
+          "D3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "casa-dos-ventos",
+    "nivel": "Travessias",
+    "nome": "Casa dos ventos",
+    "inicio": "A:A3",
+    "saida": "B:E4",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A3 B3 C3 D3",
+          "B3 B2 C2",
+          "D3 E3",
+          "D3 D2"
+        ],
+        "portas": [
+          {
+            "de": "C3",
+            "ate": "D3",
+            "seta": "O"
+          }
+        ],
+        "giros": {
+          "C2": 1
+        },
+        "virar": [
+          "D2"
+        ]
+      },
+      "B": {
+        "trilhas": [
+          "D2 C2 B2 B3 C3 D3 D4 E4",
+          "C3 C4",
+          "B3 A3"
+        ],
+        "portas": [
+          {
+            "de": "D3",
+            "ate": "D4",
+            "seta": "S"
+          }
+        ],
+        "giros": {
+          "C4": 1
+        },
+        "virar": [
+          "D2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "duas-marcas",
+    "nivel": "Rosa dos ventos",
+    "nome": "Duas marcas",
+    "inicio": "A:A3",
+    "saida": "A:E3",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A3 B3 C3 D3 E3",
+          "B3 B2",
+          "D3 D4"
+        ],
+        "giros": {
+          "B2": 1,
+          "D4": -1
+        }
+      }
+    },
+    "sequencia": [
+      "L",
+      "N"
+    ]
+  },
+  {
+    "id": "mare-dupla",
+    "nivel": "Rosa dos ventos",
+    "nome": "Maré dupla",
+    "inicio": "A:A4",
+    "saida": "B:E3",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A4 B4 B3 C3 D3",
+          "B3 B2",
+          "D3 D2"
+        ],
+        "portas": [
+          {
+            "de": "C3",
+            "ate": "D3",
+            "seta": "L"
+          }
+        ],
+        "giros": {
+          "B2": -1
+        },
+        "virar": [
+          "D2"
+        ]
+      },
+      "B": {
+        "trilhas": [
+          "D2 C2 C3 D3 E3",
+          "C3 B3 B4",
+          "C2 B2"
+        ],
+        "giros": {
+          "B4": 1
+        },
+        "virar": [
+          "D2"
+        ]
+      }
+    },
+    "sequencia": [
+      "O",
+      "N"
+    ]
+  },
+  {
+    "id": "entre-farolins",
+    "nivel": "Rosa dos ventos",
+    "nome": "Entre farolins",
+    "inicio": "A:A4",
+    "saida": "A:E2",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A4 A3 B3 C3",
+          "B3 B2",
+          "D4 D3 E3 E2",
+          "D4 C4"
+        ],
+        "portas": [
+          {
+            "de": "D3",
+            "ate": "E3",
+            "seta": "S"
+          }
+        ],
+        "giros": {
+          "B2": 1
+        },
+        "virar": [
+          "C3",
+          "D4"
+        ]
+      },
+      "B": {
+        "trilhas": [
+          "C3 C2 D2 D3 D4",
+          "C3 B3 B4",
+          "D2 E2"
+        ],
+        "portas": [
+          {
+            "de": "D2",
+            "ate": "D3",
+            "seta": "S"
+          }
+        ],
+        "giros": {
+          "B4": 1
+        },
+        "virar": [
+          "C3",
+          "D4"
+        ]
+      }
+    },
+    "sequencia": [
+      "L",
+      "S"
+    ]
+  },
+  {
+    "id": "norte-de-volta",
+    "nivel": "Rosa dos ventos",
+    "nome": "Norte de volta",
+    "inicio": "A:A4",
+    "saida": "B:E2",
+    "faces": {
+      "A": {
+        "trilhas": [
+          "A4 B4 B3 B2 C2 D2",
+          "C2 C3 D3",
+          "B4 C4",
+          "D2 E2"
+        ],
+        "portas": [
+          {
+            "de": "C2",
+            "ate": "D2",
+            "seta": "O"
+          }
+        ],
+        "giros": {
+          "C4": 1
+        },
+        "virar": [
+          "D2"
+        ]
+      },
+      "B": {
+        "trilhas": [
+          "D2 D3 C3 B3 B2",
+          "C3 C4 D4",
+          "D3 E3 E2",
+          "B2 C2"
+        ],
+        "portas": [
+          {
+            "de": "D3",
+            "ate": "E3",
+            "seta": "O"
+          }
+        ],
+        "giros": {
+          "B2": 1,
+          "D4": -1
+        },
+        "virar": [
+          "D2"
+        ]
+      }
+    },
+    "sequencia": [
+      "L",
+      "S",
+      "L"
+    ]
+  }
+]
